@@ -1,0 +1,23 @@
+[build-system]
+requires = []
+build-backend = "build_backend"
+backend-path = ["."]
+
+[project]
+name = "tiny-claude-code-python"
+version = "0.1.0"
+description = "Learning-oriented Python rewrite of the core Claude Code architecture."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["claude_code_python"]
+
+[project.scripts]
+tiny-claude-code-python = "claude_code_python.main:main"
+claude-code-python = "claude_code_python.main:main"
+
+[project.urls]
+Homepage = "https://github.com/xschen-beb/tiny-claude-code-python"
+Repository = "https://github.com/xschen-beb/tiny-claude-code-python.git"
